@@ -9,7 +9,7 @@
 
 EMS_CustomMapConfig =
 {
-	Version = 3,
+	Version = 4,
 	-- ********************************************************************************************
 	-- * Callback_OnMapStart
 	-- * this function is called directly after the loading screen vanishes
