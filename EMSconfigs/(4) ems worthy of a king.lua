@@ -9,7 +9,7 @@
 
 EMS_CustomMapConfig =
 {
-	Version = 4,
+	Version = 5,
 	-- ********************************************************************************************
 	-- * Callback_OnMapStart
 	-- * this function is called directly after the loading screen vanishes
@@ -25,7 +25,7 @@ EMS_CustomMapConfig =
 		gvMission.PlayerID = GUI.GetPlayerID()
 
 		-- TODO: Debug path
-		--local path = "maps\\user\\(4) EMS Eines Konigs wurdig\\maps\\externalmap\\"
+		--local path = "maps\\user\\(4) ems worthy of a king\\maps\\externalmap\\"
 		local path = "maps\\externalmap\\"
 
 		-- Determine language
@@ -52,7 +52,7 @@ EMS_CustomMapConfig =
 		-- Player 7 : Player of villages
 		-- Player 8 : Neutral (carts, etc...)
 
-		PlayerTeams = {1, 1, 2, 2}
+		PlayerTeams = {1, 1, 2, 2, [17] = 1}
 		TeamPlayers = {{1, 2}, {3, 4}}
 		PlayerHQs = {"Player1", "Player2", "Player3", "Player4"}
 		OtherTeam = {2, 1}
